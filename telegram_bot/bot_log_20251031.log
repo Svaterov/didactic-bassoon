@@ -1,0 +1,13 @@
+2025-10-31 13:06:20,859 - root - INFO - Бот запущен без базы данных!
+2025-10-31 13:06:24,306 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getMe "HTTP/1.1 200 OK"
+2025-10-31 13:06:24,358 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-31 13:06:24,359 - telegram.ext.Application - INFO - Application started
+2025-10-31 13:06:29,604 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:06:39,715 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:06:49,765 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:06:59,813 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:07:09,861 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:07:19,911 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:07:29,964 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:07:34,372 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
+2025-10-31 13:07:44,424 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8421874114:AAEGDUmp0EOMEeSndd669off9FFyrH2XvNA/getUpdates "HTTP/1.1 200 OK"
